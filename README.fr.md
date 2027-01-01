@@ -17,4 +17,6 @@ Ce que ces résultats ne disent pas :
 - Les deux conjectures sur [A000009](https://oeis.org/A000009) sont vérifiées sur des intervalles finis. Aucune n'est démontrée.
 
 Publié par XocoNovo. Les programmes, la preuve Lean et ces textes ont été écrits et exécutés avec l'aide de Claude (Anthropic).
+Référence à citer (DOI) : [10.5281/zenodo.25880000](https://doi.org/10.5281/zenodo.25880000), qui mène toujours à la dernière version. Version 1.0.0 : [10.5281/zenodo.25880001](https://doi.org/10.5281/zenodo.25880001).
+
 Les explications détaillées de chaque dossier sont en anglais. Licence : [MIT](LICENSE).

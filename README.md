@@ -34,4 +34,5 @@ Program comments and some program output are in French.
 
 ## Citing and licence
 
-See [`CITATION.cff`](CITATION.cff). Everything here is under the [MIT licence](LICENSE).
+DOI: [10.5281/zenodo.25880000](https://doi.org/10.5281/zenodo.25880000) (always the latest version; version 1.0.0 is [10.5281/zenodo.25880001](https://doi.org/10.5281/zenodo.25880001)).
+See also [`CITATION.cff`](CITATION.cff). Everything here is under the [MIT licence](LICENSE).
