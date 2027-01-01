@@ -1,0 +1,39 @@
+q 7.283560037612915
+T 200000 K 447 h 1155 b 1165 kk 18 Tb 233000000 nvals 2000 HI 4.5564e349 time 10.56753158569336
+blocks 14
+Data: 9s peakMB=592 status=0
+KDefs: 1s peakMB=35 status=0
+K_h_HI: 1s peakMB=34 status=0
+K_h_base: 1s peakMB=38 status=0
+K_h_cvl: 2s peakMB=563 status=0
+K_h_grow: 1s peakMB=35 status=0
+K_h_id0: 27s peakMB=6102 status=0
+K_h_mask0: 22s peakMB=5686 status=0
+K_h_ndcov: 4s peakMB=883 status=0
+K_h_par: 2s peakMB=616 status=0
+K_h_small0: 23s peakMB=5686 status=0
+K_h_vals0: 35s peakMB=8088 status=0
+K_nd_0: 9s peakMB=1441 status=0
+K_nd_1: 11s peakMB=1447 status=0
+K_nd_10: 9s peakMB=1440 status=0
+K_nd_11: 10s peakMB=1440 status=0
+K_nd_12: 8s peakMB=1438 status=0
+K_nd_13: 4s peakMB=843 status=0
+K_nd_2: 8s peakMB=1444 status=0
+K_nd_3: 8s peakMB=1443 status=0
+K_nd_4: 10s peakMB=1446 status=0
+K_nd_5: 8s peakMB=1438 status=0
+K_nd_6: 8s peakMB=1440 status=0
+K_nd_7: 8s peakMB=1445 status=0
+K_nd_8: 8s peakMB=1443 status=0
+K_nd_9: 8s peakMB=1447 status=0
+NdAll: 1s peakMB=30 status=0
+Kern: 1s peakMB=36 status=0
+Final: 39s peakMB=10856 status=0
+log_K_h_id0.txt:type checking took 25.3s
+log_K_h_mask0.txt:type checking took 21s
+log_K_h_par.txt:type checking took 1.03s
+log_K_h_small0.txt:type checking took 21.4s
+log_K_h_vals0.txt:type checking took 34.6s
+log_Final.txt:tactic execution of Lean.Parser.Tactic.obtain took 18.5s
+log_Final.txt:'A9.conjA_upto' depends on axioms: [propext, Classical.choice, Quot.sound]

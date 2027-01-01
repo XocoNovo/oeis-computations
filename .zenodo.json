@@ -1,0 +1,8 @@
+{
+  "title": "Computations on OEIS A062714 and A000009",
+  "upload_type": "software",
+  "creators": [{"name": "XocoNovo"}],
+  "license": "MIT",
+  "description": "New upper bounds a(13) <= 143, a(14) <= 167 and a(15) <= 194 for OEIS A062714, and finite verifications of two conjectures of Zhi-Wei Sun on OEIS A000009 (one of them certified in Lean 4), with data and checking programs. Made with the help of Claude (Anthropic).",
+  "keywords": ["OEIS", "A062714", "A000009", "permutations", "supersequence", "partitions", "Lean"]
+}

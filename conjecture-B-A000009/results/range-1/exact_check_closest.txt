@@ -1,0 +1,2 @@
+n=8044605 bits_p=10471 bits_q=7403 residue_mismatches=0/192 dist_rel=5.705334e-08
+n=216077 bits_p=1700 bits_q=1201 residue_mismatches=0/192 dist_rel=1.570104e-07

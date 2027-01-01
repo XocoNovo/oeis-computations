@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use these results, please cite this repository.
+title: Computations on OEIS A062714 and A000009
+type: software
+authors:
+  - alias: XocoNovo
+license: MIT
+repository-code: https://github.com/XocoNovo/oeis-computations

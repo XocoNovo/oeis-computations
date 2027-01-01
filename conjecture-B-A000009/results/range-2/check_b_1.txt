@@ -1,0 +1,1 @@
+RANGE 12500001 15000000 R=268 S=2 certified_pairs=7500000 candidates=0 unresolved_n=0
